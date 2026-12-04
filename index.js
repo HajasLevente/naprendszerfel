@@ -104,7 +104,7 @@ app.post('/api/ujbolygo', (req, res) => {
     });
 });
 
-// 8. Bolygó típusok lekérdezése
+// 8. 
 app.get('/api/tipus', (req, res) => {
     const sql = 'SELECT tipus_id, tipus_neve FROM bolygo_tipusok;';
     db.query(sql, (err, results) => {
