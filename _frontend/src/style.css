@@ -50,8 +50,10 @@
 }
 
 .container {
-    background-color: rgb(164, 190, 219);
-    min-height: 100vh;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
 }
 
 .container nav.navbar ul.navbar-nav li.nav-item a.active{
@@ -85,3 +87,15 @@
     color: rgb(100, 100, 160) !important;
     font-weight: bold;
 }   
+
+html, body, #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.main-wrapper {
+    background-color: rgb(176, 196, 222); /* a mintakép világoskékje */
+    min-height: 100vh;
+}
